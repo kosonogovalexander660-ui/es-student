@@ -1,0 +1,33 @@
+задание: 2.1.2
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000001
+порт: COM99
+начало: 2026-12-12T12:02:00
+источник: ручная симуляция по исходному коду с помощью ИИ. Адреса объектов, время, порт и серийный номер условные.
+   0.000 --> enable
+   0.020 <-- enable
+   0.021 <-- dbg read_line:81 got enable
+   0.022 <-- inf led_enable:20 led on
+   2.100 --> disable
+   2.120 <-- disable
+   2.121 <-- dbg read_line:81 got disable
+   2.122 <-- inf led_disable:26 led off
+   4.200 --> info
+   4.220 <-- info
+   4.221 <-- dbg read_line:81 got info
+   4.222 <-- project: 211-command-usb
+   4.223 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+   4.224 <-- board: pico
+   4.225 <-- serial: 0000000000000001
+   4.226 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   4.227 <-- pico-sdk: 2.3.0
+   6.300 --> ping
+   6.320 <-- ping
+   6.321 <-- dbg read_line:81 got ping
+   6.322 <-- pong
+   8.400 --> nosuchcommand
+   8.420 <-- nosuchcommand
+   8.421 <-- dbg read_line:81 got nosuchcommand
+   8.422 <-- err handle_command:58 unknown command: nosuchcommand
+итог: отправлено команд 5, принято строк 20

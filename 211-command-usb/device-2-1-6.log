@@ -1,0 +1,46 @@
+задание: 2.1.6
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000001
+порт: COM99
+начало: 2026-12-12T12:06:00
+источник: ручная симуляция по исходному коду с помощью ИИ. Адреса объектов, время, порт и серийный номер условные.
+   0.000 --> boot_info
+   0.020 <-- boot_info
+   0.021 <-- dbg read_line:81 got boot_info
+   0.022 <-- vector table   0x10000100
+   0.023 <--   stack top    0x20042000
+   0.024 <--   reset        0x100001f7
+   0.025 <--   reset (even) 0x100001f6
+   0.026 <-- gpio in        0xd0000004
+   0.027 <--   led bit      0
+   0.028 <--   gpio_get     0
+   2.100 --> enable
+   2.120 <-- enable
+   2.121 <-- dbg read_line:81 got enable
+   2.122 <-- inf led_enable:20 led on
+   4.200 --> boot_info
+   4.220 <-- boot_info
+   4.221 <-- dbg read_line:81 got boot_info
+   4.222 <-- vector table   0x10000100
+   4.223 <--   stack top    0x20042000
+   4.224 <--   reset        0x100001f7
+   4.225 <--   reset (even) 0x100001f6
+   4.226 <-- gpio in        0xd0000004
+   4.227 <--   led bit      1
+   4.228 <--   gpio_get     1
+   6.300 --> disable
+   6.320 <-- disable
+   6.321 <-- dbg read_line:81 got disable
+   6.322 <-- inf led_disable:26 led off
+   8.400 --> boot_info
+   8.420 <-- boot_info
+   8.421 <-- dbg read_line:81 got boot_info
+   8.422 <-- vector table   0x10000100
+   8.423 <--   stack top    0x20042000
+   8.424 <--   reset        0x100001f7
+   8.425 <--   reset (even) 0x100001f6
+   8.426 <-- gpio in        0xd0000004
+   8.427 <--   led bit      0
+   8.428 <--   gpio_get     0
+итог: отправлено команд 5, принято строк 33
