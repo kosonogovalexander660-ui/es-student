@@ -1,0 +1,41 @@
+задание: 3.1.2
+проект: 311-adc
+устройство: 2e8a:000a
+серийный номер: 0000000000000001
+порт: COM99
+начало: 2026-12-13T00:01:00
+источник: ручная симуляция по исходному коду с помощью ИИ. Плата не подключалась. Время и показания модельные.
+   0.000 -->
+   0.518 --> help
+   0.530 <-- help
+   0.531 <-- help command
+   0.532 <-- info command
+   0.533 <-- get_voltage command
+   0.534 <-- get_temp command
+   0.535 <-- tm_start command
+   0.536 <-- tm_stop command
+   0.537 <-- charge_on command
+   0.538 <-- charge_off command
+   1.536 --> info
+   1.548 <-- info
+   1.549 <-- name: es-adc
+   1.550 <-- version: 1.0.0
+   1.551 <-- project: 311-adc
+   1.552 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+   1.553 <-- board: pico
+   1.554 <-- serial: 0000000000000001
+   1.555 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.556 <-- pico-sdk: 2.3.0
+   2.554 --> get_temp
+   2.566 <-- get_temp
+   2.567 <-- temp: 27.4 C
+   3.572 --> get_temp
+   3.584 <-- get_temp
+   3.585 <-- temp: 27.5 C
+   4.590 --> get_temp
+   4.602 <-- get_temp
+   4.603 <-- temp: 27.3 C
+   5.608 --> get_voltage
+   5.620 <-- get_voltage
+   5.621 <-- voltage: 1.651 V
+итог: отправлено кадров 7, принято строк 26
