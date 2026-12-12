@@ -118,7 +118,7 @@ void fw_info(void)
 
 void boot_info(void)
 {
-    const volatile uint32_t *vectors = (const volatile uint32_t *)VECTOR_TABLE;
+    const uint32_t *vectors = (const uint32_t *)VECTOR_TABLE;
     const volatile uint32_t *gpio_in = (const volatile uint32_t *)(SIO_BASE + SIO_GPIO_IN_OFFSET);
     uint pin = led_pin();
     uint32_t reset = vectors[1];
