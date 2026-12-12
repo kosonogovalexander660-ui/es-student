@@ -9,6 +9,7 @@
    0.518 --> help
    0.530 <-- help
    0.531 <-- help command
+   0.532 <-- uptime show elapsed time
    0.532 <-- info command
    0.533 <-- get_voltage command
    0.534 <-- get_temp command
@@ -105,4 +106,4 @@
    9.680 --> get_voltage
    9.692 <-- get_voltage
    9.693 <-- voltage: 1.651 V
-итог: отправлено кадров 11, принято строк 89
+итог: отправлено кадров 11, принято строк 90

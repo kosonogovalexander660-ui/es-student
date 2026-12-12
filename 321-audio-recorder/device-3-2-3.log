@@ -1,0 +1,64 @@
+задание: 3.2.3
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 0000000000000001
+порт: COM99
+начало: 2026-12-13T00:01:00
+источник: ручная симуляция по исходному коду с помощью ИИ. Плата не подключалась. Время и показания модельные.
+   0.000 -->
+   0.518 --> help
+   0.530 <-- help
+   0.531 <-- help command
+   0.532 <-- info command
+   0.533 <-- uptime command
+   0.534 <-- pi command
+   0.535 <-- pi_start command
+   0.536 <-- get_voltage command
+   0.537 <-- get_temp command
+   0.538 <-- tm_start command
+   0.539 <-- tm_stop command
+   0.540 <-- timer_blink_start command
+   0.541 <-- timer_blink_stop command
+   0.542 <-- cap_start command
+   0.543 <-- cap_dump command
+   0.544 <-- dma_cap command
+   0.545 <-- stream_start command
+   0.546 <-- stream_stop command
+   0.547 <-- generate_tone command
+   0.548 <-- wdt_enable command
+   0.549 <-- hang command
+   0.550 <-- reset_reason command
+   0.551 <-- mic_bias command
+   0.552 <-- mic_level command
+   1.536 --> info
+   1.548 <-- info
+   1.549 <-- name: es-audio-recorder
+   1.550 <-- version: 1.0.0
+   1.551 <-- project: 321-audio-recorder
+   1.552 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+   1.553 <-- board: pico
+   1.554 <-- serial: 0000000000000001
+   1.555 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.556 <-- pico-sdk: 2.3.0
+   2.554 --> dma_cap 1000
+   2.566 <-- dma_cap 1000
+   2.597 <-- dma_cap: 1000 samples in 22676 us, expected 22676 us, min 850 max 1150 mean 936.6
+   3.072 --> dma_cap 4410
+   3.084 <-- dma_cap 4410
+   3.192 <-- dma_cap: 4410 samples in 100000 us, expected 100000 us, min 850 max 1150 mean 936.6
+   3.590 --> dma_cap 8192
+   3.602 <-- dma_cap 8192
+   3.796 <-- dma_cap: 8192 samples in 185760 us, expected 185760 us, min 850 max 1150 mean 936.6
+   4.108 --> uptime
+   4.120 <-- uptime
+   4.121 <-- uptime: 8108 ms
+   4.626 --> dma_cap 0
+   4.638 <-- dma_cap 0
+   4.639 <-- error: N must be 1..8192
+   5.144 --> dma_cap 9000
+   5.156 <-- dma_cap 9000
+   5.157 <-- error: N must be 1..8192
+   5.662 --> dma_cap
+   5.674 <-- dma_cap
+   5.675 <-- error: usage dma_cap <N>
+итог: отправлено кадров 10, принято строк 46

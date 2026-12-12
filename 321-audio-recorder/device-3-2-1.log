@@ -1,0 +1,80 @@
+задание: 3.2.1
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 0000000000000001
+порт: COM99
+начало: 2026-12-13T00:01:00
+источник: ручная симуляция по исходному коду с помощью ИИ. Плата не подключалась. Время и показания модельные.
+   0.000 -->
+   0.518 --> help
+   0.530 <-- help
+   0.531 <-- help command
+   0.532 <-- info command
+   0.533 <-- uptime command
+   0.534 <-- pi command
+   0.535 <-- pi_start command
+   0.536 <-- get_voltage command
+   0.537 <-- get_temp command
+   0.538 <-- tm_start command
+   0.539 <-- tm_stop command
+   0.540 <-- timer_blink_start command
+   0.541 <-- timer_blink_stop command
+   0.542 <-- cap_start command
+   0.543 <-- cap_dump command
+   0.544 <-- dma_cap command
+   0.545 <-- stream_start command
+   0.546 <-- stream_stop command
+   0.547 <-- generate_tone command
+   0.548 <-- wdt_enable command
+   0.549 <-- hang command
+   0.550 <-- reset_reason command
+   0.551 <-- mic_bias command
+   0.552 <-- mic_level command
+   1.536 --> info
+   1.548 <-- info
+   1.549 <-- name: es-audio-recorder
+   1.550 <-- version: 1.0.0
+   1.551 <-- project: 321-audio-recorder
+   1.552 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+   1.553 <-- board: pico
+   1.554 <-- serial: 0000000000000001
+   1.555 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.556 <-- pico-sdk: 2.3.0
+   2.554 --> timer_blink_start 250
+   2.566 <-- timer_blink_start 250
+   2.567 <-- timer_blink: started, period 250 ms
+   3.572 --> pi_start 3000000
+   3.584 <-- pi_start 3000000
+   3.585 <-- pi: started, 3000000 terms
+   4.590 --> uptime
+   4.602 <-- uptime
+   4.603 <-- uptime: 8590 ms
+   5.608 --> info
+   5.620 <-- info
+   5.621 <-- name: es-audio-recorder
+   5.622 <-- version: 1.0.0
+   5.623 <-- project: 321-audio-recorder
+   5.624 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+   5.625 <-- board: pico
+   5.626 <-- serial: 0000000000000001
+   5.627 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   5.628 <-- pico-sdk: 2.3.0
+   6.626 --> pi
+   6.638 <-- pi
+   6.639 <-- pi: running
+   8.644 --> timer_blink_stop
+   8.656 <-- timer_blink_stop
+   8.657 <-- timer_blink: stopped, 24 toggles
+   9.662 --> timer_blink_start 100
+   9.674 <-- timer_blink_start 100
+   9.675 <-- timer_blink: started, period 100 ms
+  11.680 --> timer_blink_stop
+  11.692 <-- timer_blink_stop
+  11.693 <-- timer_blink: stopped, 20 toggles
+  12.698 --> timer_blink_start 5
+  12.710 <-- timer_blink_start 5
+  12.711 <-- error: period_ms must be 10..60000
+  13.216 --> timer_blink_start
+  13.228 <-- timer_blink_start
+  13.229 <-- error: usage timer_blink_start <period_ms>
+итог: отправлено кадров 13, принято строк 59

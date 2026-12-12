@@ -1,0 +1,61 @@
+задание: 3.2.7
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 0000000000000001
+порт: COM99
+начало: 2026-12-13T00:01:00
+источник: ручная симуляция по исходному коду с помощью ИИ. Плата не подключалась. Время и показания модельные.
+   0.000 -->
+   0.518 --> help
+   0.530 <-- help
+   0.531 <-- help command
+   0.532 <-- info command
+   0.533 <-- uptime command
+   0.534 <-- pi command
+   0.535 <-- pi_start command
+   0.536 <-- get_voltage command
+   0.537 <-- get_temp command
+   0.538 <-- tm_start command
+   0.539 <-- tm_stop command
+   0.540 <-- timer_blink_start command
+   0.541 <-- timer_blink_stop command
+   0.542 <-- cap_start command
+   0.543 <-- cap_dump command
+   0.544 <-- dma_cap command
+   0.545 <-- stream_start command
+   0.546 <-- stream_stop command
+   0.547 <-- generate_tone command
+   0.548 <-- wdt_enable command
+   0.549 <-- hang command
+   0.550 <-- reset_reason command
+   0.551 <-- mic_bias command
+   0.552 <-- mic_level command
+   1.536 --> info
+   1.548 <-- info
+   1.549 <-- name: es-audio-recorder
+   1.550 <-- version: 1.0.0
+   1.551 <-- project: 321-audio-recorder
+   1.552 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+   1.553 <-- board: pico
+   1.554 <-- serial: 0000000000000001
+   1.555 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.556 <-- pico-sdk: 2.3.0
+   2.554 --> mic_bias
+   2.566 <-- mic_bias
+   2.669 <-- mic: bias 1.244 V
+   3.072 --> mic_level
+   3.084 <-- mic_level
+   3.187 <-- mic: level 22.4 mV rms, peak 85.4 mV, 100 ms
+   3.590 --> mic_level 50
+   3.602 <-- mic_level 50
+   3.655 <-- mic: level 21.8 mV rms, peak 72.2 mV, 50 ms
+   4.108 --> mic_level 185
+   4.120 <-- mic_level 185
+   4.309 <-- mic: level 23.2 mV rms, peak 92.4 mV, 185 ms
+   4.626 --> mic_level 0
+   4.638 <-- mic_level 0
+   4.639 <-- error: ms must be 1..185
+   5.144 --> mic_level 200
+   5.156 <-- mic_level 200
+   5.157 <-- error: ms must be 1..185
+итог: отправлено кадров 9, принято строк 44

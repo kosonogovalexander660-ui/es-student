@@ -1,0 +1,79 @@
+задание: 3.2.6
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 0000000000000001
+порт: COM99
+начало: 2026-12-13T00:01:00
+источник: ручная симуляция по исходному коду с помощью ИИ. Плата не подключалась. Время и показания модельные.
+   0.000 -->
+   0.518 --> help
+   0.530 <-- help
+   0.531 <-- help command
+   0.532 <-- info command
+   0.533 <-- uptime command
+   0.534 <-- pi command
+   0.535 <-- pi_start command
+   0.536 <-- get_voltage command
+   0.537 <-- get_temp command
+   0.538 <-- tm_start command
+   0.539 <-- tm_stop command
+   0.540 <-- timer_blink_start command
+   0.541 <-- timer_blink_stop command
+   0.542 <-- cap_start command
+   0.543 <-- cap_dump command
+   0.544 <-- dma_cap command
+   0.545 <-- stream_start command
+   0.546 <-- stream_stop command
+   0.547 <-- generate_tone command
+   0.548 <-- wdt_enable command
+   0.549 <-- hang command
+   0.550 <-- reset_reason command
+   0.551 <-- mic_bias command
+   0.552 <-- mic_level command
+   1.536 --> info
+   1.548 <-- info
+   1.549 <-- name: es-audio-recorder
+   1.550 <-- version: 1.0.0
+   1.551 <-- project: 321-audio-recorder
+   1.552 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+   1.553 <-- board: pico
+   1.554 <-- serial: 0000000000000001
+   1.555 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.556 <-- pico-sdk: 2.3.0
+   2.554 --> reset_reason
+   2.566 <-- reset_reason
+   2.567 <-- reset: other, restarts 0
+   3.072 --> wdt_enable 9000
+   3.084 <-- wdt_enable 9000
+   3.085 <-- error: timeout_ms must be 1..8388
+   3.590 --> wdt_enable 2000
+   3.602 <-- wdt_enable 2000
+   3.603 <-- wdt: enabled, timeout 2000 ms
+   4.108 --> uptime
+   4.120 <-- uptime
+   4.121 <-- uptime: 8108 ms
+   7.126 --> uptime
+   7.138 <-- uptime
+   7.139 <-- uptime: 11126 ms
+   7.644 --> hang
+   7.656 <-- hang
+   7.657 <-- hang: superloop stopped
+   8.662 --- ждём перезапуска платы
+   10.150 --- плата снова на связи
+  10.980 --> reset_reason
+  10.992 <-- reset_reason
+  10.993 <-- reset: watchdog, restarts 1
+  11.498 --> uptime
+  11.510 <-- uptime
+  11.511 <-- uptime: 1854 ms
+  12.016 --> info
+  12.028 <-- info
+  12.029 <-- name: es-audio-recorder
+  12.030 <-- version: 1.0.0
+  12.031 <-- project: 321-audio-recorder
+  12.032 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
+  12.033 <-- board: pico
+  12.034 <-- serial: 0000000000000001
+  12.035 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+  12.036 <-- pico-sdk: 2.3.0
+итог: отправлено кадров 12, принято строк 57
