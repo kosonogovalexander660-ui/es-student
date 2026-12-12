@@ -22,8 +22,8 @@ target_include_directories(${PROJECT_NAME} PRIVATE
     logging
     device
     memory
-    clock
-    profiling
+    ${CMAKE_CURRENT_SOURCE_DIR}/clock
+    ${CMAKE_CURRENT_SOURCE_DIR}/profiling
     ${CMAKE_CURRENT_SOURCE_DIR}
 )
 

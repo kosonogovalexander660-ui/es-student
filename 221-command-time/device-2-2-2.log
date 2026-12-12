@@ -7,11 +7,11 @@
 источник: ручная симуляция по исходному коду с помощью ИИ. Частоты, тайминги, адреса и значения профилирования модельные.
    0.000 --> uptime
    0.005 <-- uptime
-   0.006 <-- dbg read_line:112 got uptime
+   0.006 <-- dbg read_line:107 got uptime
    0.007 <-- uptime: 4007 ms
    0.420 --> boot_info
    0.425 <-- boot_info
-   0.426 <-- dbg read_line:112 got boot_info
+   0.426 <-- dbg read_line:107 got boot_info
    0.427 <-- vector table   0x10000100
    0.428 <--   stack top    0x20042000
    0.429 <--   reset        0x100001f7
@@ -21,11 +21,11 @@
    0.433 <--   gpio_get     0
    0.840 --> uptime
    0.845 <-- uptime
-   0.846 <-- dbg read_line:112 got uptime
+   0.846 <-- dbg read_line:107 got uptime
    0.847 <-- uptime: 4847 ms
    1.260 --> boot_info
    1.265 <-- boot_info
-   1.266 <-- dbg read_line:112 got boot_info
+   1.266 <-- dbg read_line:107 got boot_info
    1.267 <-- vector table   0x10000100
    1.268 <--   stack top    0x20042000
    1.269 <--   reset        0x100001f7
@@ -35,11 +35,11 @@
    1.273 <--   gpio_get     0
    1.680 --> uptime
    1.685 <-- uptime
-   1.686 <-- dbg read_line:112 got uptime
+   1.686 <-- dbg read_line:107 got uptime
    1.687 <-- uptime: 5687 ms
    2.100 --> boot_info
    2.105 <-- boot_info
-   2.106 <-- dbg read_line:112 got boot_info
+   2.106 <-- dbg read_line:107 got boot_info
    2.107 <-- vector table   0x10000100
    2.108 <--   stack top    0x20042000
    2.109 <--   reset        0x100001f7
@@ -49,11 +49,11 @@
    2.113 <--   gpio_get     0
    2.520 --> uptime
    2.525 <-- uptime
-   2.526 <-- dbg read_line:112 got uptime
+   2.526 <-- dbg read_line:107 got uptime
    2.527 <-- uptime: 6527 ms
    2.940 --> boot_info
    2.945 <-- boot_info
-   2.946 <-- dbg read_line:112 got boot_info
+   2.946 <-- dbg read_line:107 got boot_info
    2.947 <-- vector table   0x10000100
    2.948 <--   stack top    0x20042000
    2.949 <--   reset        0x100001f7

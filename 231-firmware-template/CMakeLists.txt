@@ -1,0 +1,20 @@
+cmake_minimum_required(VERSION 3.15)
+
+set(PICO_BOARD pico CACHE STRING "Pico board")
+set(PICO_PLATFORM rp2040)
+include(pico_sdk_import.cmake)
+project(231_firmware_template)
+pico_sdk_init()
+
+set(PROFILING_ENABLED 1 CACHE STRING "Enable profiling: 1 or 0")
+add_compile_options(-Wall)
+add_subdirectory(../libs ${CMAKE_BINARY_DIR}/libs)
+add_subdirectory(platform)
+add_subdirectory(logic)
+
+add_executable(${PROJECT_NAME} main.c)
+target_link_libraries(${PROJECT_NAME} PRIVATE pico_stdlib logic platform logging profiling)
+pico_set_linker_script(${PROJECT_NAME} ${CMAKE_CURRENT_SOURCE_DIR}/memmap_rp2040.ld)
+pico_enable_stdio_usb(${PROJECT_NAME} 1)
+pico_enable_stdio_uart(${PROJECT_NAME} 0)
+pico_add_extra_outputs(${PROJECT_NAME})

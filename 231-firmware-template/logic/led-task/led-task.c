@@ -1,0 +1,66 @@
+#include "led-task/led-task.h"
+
+#include "platform/platform.h"
+#include "systime/systime.h"
+
+static led_state_t state;
+static uint32_t period_ms;
+static uint64_t last_us;
+static bool output_on;
+
+void led_task_init(void)
+{
+    period_ms = 1000;
+    led_task_set_state(LED_BLINK);
+}
+
+void led_task_handle(void)
+{
+    switch (state)
+    {
+        case LED_OFF:
+        case LED_ON:
+            break;
+        case LED_BLINK:
+            if (systime_period_elapsed(&last_us, (uint64_t)period_ms * 500u))
+            {
+                output_on = !output_on;
+                platform_led_set(output_on);
+            }
+            break;
+    }
+}
+
+void led_task_set_state(led_state_t next)
+{
+    state = next;
+    last_us = systime_us();
+    output_on = state != LED_OFF;
+    platform_led_set(output_on);
+}
+
+led_state_t led_task_get_state(void)
+{
+    return state;
+}
+
+bool led_task_set_period_ms(uint32_t new_period_ms)
+{
+    if (new_period_ms == 0)
+    {
+        return false;
+    }
+    period_ms = new_period_ms;
+    last_us = systime_us();
+    return true;
+}
+
+uint32_t led_task_get_period_ms(void)
+{
+    return period_ms;
+}
+
+void led_task_next_state(void)
+{
+    led_task_set_state(state == LED_BLINK ? LED_OFF : state + 1);
+}

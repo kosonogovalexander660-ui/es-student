@@ -16,11 +16,6 @@ const uint BLINK_HALF_PERIOD_MS = 500;
 // При оценке 600 тактов на член и 125 МГц миллион членов займёт около 4,8 с.
 const uint CALC_PI_TERMS = 1000000;
 
-static void uptime(void)
-{
-    printf("uptime: %llu ms\n", (unsigned long long)(time_us_64() / 1000));
-}
-
 static double calc_pi(uint terms)
 {
     double sum = 0.0;
@@ -152,7 +147,7 @@ int main(void)
         profiling_iteration();
         uint64_t now = time_us_64();
         uint64_t elapsed = now - last_blink;
-        if (elapsed >= period_us)
+        if (now - last_blink >= period_us)
         {
             uint64_t periods = elapsed / period_us;
             last_blink += periods * period_us;

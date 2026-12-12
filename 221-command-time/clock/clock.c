@@ -2,6 +2,7 @@
 
 #include <stdio.h>
 #include "hardware/clocks.h"
+#include "pico/stdlib.h"
 #include "log.h"
 
 const uint32_t CLK_SYS_LOW_KHZ = 62500;
@@ -44,4 +45,9 @@ void clk_sys_low(void)
 void clk_sys_default(void)
 {
     clk_sys_set(SYS_CLK_KHZ);
+}
+
+void uptime(void)
+{
+    printf("uptime: %llu ms\n", (unsigned long long)(time_us_64() / 1000));
 }

@@ -7,7 +7,7 @@
 источник: ручная симуляция по исходному коду с помощью ИИ. Частоты, тайминги, адреса и значения профилирования модельные.
    0.000 --> clk_info
    0.005 <-- clk_info
-   0.006 <-- dbg read_line:112 got clk_info
+   0.006 <-- dbg read_line:107 got clk_info
    0.007 <-- clock      set kHz measured kHz
    0.008 <-- clk_ref      12000        12001
    0.009 <-- clk_sys     125000       125000
@@ -17,7 +17,7 @@
    0.013 <-- rosc             -         5774
    2.050 --> info
    2.055 <-- info
-   2.056 <-- dbg read_line:112 got info
+   2.056 <-- dbg read_line:107 got info
    2.057 <-- project: 221-command-time
    2.058 <-- repo: https://github.com/kosonogovalexander660-ui/es-student
    2.059 <-- board: pico

@@ -1,7 +1,7 @@
 #pragma once
 
 #define DEVICE_NAME "es-cmd-time"
-#define FIRMWARE_VERSION "1.0.0"
+#define FIRMWARE_VERSION "1.1.0"
 #define DEVICE_PROJECT "221-command-time"
 #define DEVICE_REPO "https://github.com/kosonogovalexander660-ui/es-student"
 

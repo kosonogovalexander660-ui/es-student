@@ -7,31 +7,31 @@
 источник: ручная симуляция по исходному коду с помощью ИИ. Частоты, тайминги, адреса и значения профилирования модельные.
    0.000 --> main_time_reset
    0.005 <-- main_time_reset
-   0.006 <-- dbg read_line:112 got main_time_reset
+   0.006 <-- dbg read_line:107 got main_time_reset
    0.007 <-- max reset
    2.050 --> main_time_exec
    2.055 <-- main_time_exec
-   2.056 <-- dbg read_line:112 got main_time_exec
+   2.056 <-- dbg read_line:107 got main_time_exec
    2.057 <-- iteration avg 2.41 us, max 608 us
    3.080 --> calc_pi
    3.085 <-- calc_pi
-   3.086 <-- dbg read_line:112 got calc_pi
+   3.086 <-- dbg read_line:107 got calc_pi
    7.785 <-- pi: 3.14159165
    7.786 <-- time: 4698 ms
    9.110 --> main_time_exec
    9.115 <-- main_time_exec
-   9.116 <-- dbg read_line:112 got main_time_exec
+   9.116 <-- dbg read_line:107 got main_time_exec
    9.117 <-- iteration avg 5.60 us, max 4699216 us
   14.150 --> main_time_exec
   14.155 <-- main_time_exec
-  14.156 <-- dbg read_line:112 got main_time_exec
+  14.156 <-- dbg read_line:107 got main_time_exec
   14.157 <-- iteration avg 2.63 us, max 4699216 us
   15.180 --> main_time_reset
   15.185 <-- main_time_reset
-  15.186 <-- dbg read_line:112 got main_time_reset
+  15.186 <-- dbg read_line:107 got main_time_reset
   15.187 <-- max reset
   16.220 --> main_time_exec
   16.225 <-- main_time_exec
-  16.226 <-- dbg read_line:112 got main_time_exec
+  16.226 <-- dbg read_line:107 got main_time_exec
   16.227 <-- iteration avg 2.40 us, max 550 us
 итог: отправлено команд 7, принято строк 22

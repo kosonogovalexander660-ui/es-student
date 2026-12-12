@@ -7,7 +7,7 @@
 источник: ручная симуляция по исходному коду с помощью ИИ. Частоты, тайминги, адреса и значения профилирования модельные.
    0.000 --> clk_info
    0.005 <-- clk_info
-   0.006 <-- dbg read_line:112 got clk_info
+   0.006 <-- dbg read_line:107 got clk_info
    0.007 <-- clock      set kHz measured kHz
    0.008 <-- clk_ref      12000        12001
    0.009 <-- clk_sys     125000       125000
@@ -17,24 +17,24 @@
    0.013 <-- rosc             -         5774
    1.040 --> main_time_reset
    1.045 <-- main_time_reset
-   1.046 <-- dbg read_line:112 got main_time_reset
+   1.046 <-- dbg read_line:107 got main_time_reset
    1.047 <-- max reset
    3.080 --> main_time_exec
    3.085 <-- main_time_exec
-   3.086 <-- dbg read_line:112 got main_time_exec
+   3.086 <-- dbg read_line:107 got main_time_exec
    3.087 <-- iteration avg 2.41 us, max 608 us
    4.120 --> calc_pi
    4.125 <-- calc_pi
-   4.126 <-- dbg read_line:112 got calc_pi
+   4.126 <-- dbg read_line:107 got calc_pi
    8.825 <-- pi: 3.14159165
    8.826 <-- time: 4698 ms
   10.160 --> clk_sys_low
   10.165 <-- clk_sys_low
-  10.166 <-- dbg read_line:112 got clk_sys_low
-  10.167 <-- inf clk_sys_set:26 clk_sys 62500 kHz
+  10.166 <-- dbg read_line:107 got clk_sys_low
+  10.167 <-- inf clk_sys_set:32 clk_sys 62500 kHz
   11.200 --> clk_info
   11.205 <-- clk_info
-  11.206 <-- dbg read_line:112 got clk_info
+  11.206 <-- dbg read_line:107 got clk_info
   11.207 <-- clock      set kHz measured kHz
   11.208 <-- clk_ref      12000        12001
   11.209 <-- clk_sys      62500        62500
@@ -44,32 +44,32 @@
   11.213 <-- rosc             -         5774
   12.240 --> uptime
   12.245 <-- uptime
-  12.246 <-- dbg read_line:112 got uptime
+  12.246 <-- dbg read_line:107 got uptime
   12.247 <-- uptime: 16247 ms
   14.280 --> uptime
   14.285 <-- uptime
-  14.286 <-- dbg read_line:112 got uptime
+  14.286 <-- dbg read_line:107 got uptime
   14.287 <-- uptime: 18287 ms
   15.320 --> main_time_reset
   15.325 <-- main_time_reset
-  15.326 <-- dbg read_line:112 got main_time_reset
+  15.326 <-- dbg read_line:107 got main_time_reset
   15.327 <-- max reset
   17.360 --> main_time_exec
   17.365 <-- main_time_exec
-  17.366 <-- dbg read_line:112 got main_time_exec
+  17.366 <-- dbg read_line:107 got main_time_exec
   17.367 <-- iteration avg 4.77 us, max 640 us
   18.400 --> calc_pi
   18.405 <-- calc_pi
-  18.406 <-- dbg read_line:112 got calc_pi
+  18.406 <-- dbg read_line:107 got calc_pi
   27.803 <-- pi: 3.14159165
   27.804 <-- time: 9396 ms
   29.440 --> clk_sys_default
   29.445 <-- clk_sys_default
-  29.446 <-- dbg read_line:112 got clk_sys_default
-  29.447 <-- inf clk_sys_set:26 clk_sys 125000 kHz
+  29.446 <-- dbg read_line:107 got clk_sys_default
+  29.447 <-- inf clk_sys_set:32 clk_sys 125000 kHz
   30.480 --> clk_info
   30.485 <-- clk_info
-  30.486 <-- dbg read_line:112 got clk_info
+  30.486 <-- dbg read_line:107 got clk_info
   30.487 <-- clock      set kHz measured kHz
   30.488 <-- clk_ref      12000        12001
   30.489 <-- clk_sys     125000       125000
@@ -79,7 +79,7 @@
   30.493 <-- rosc             -         5774
   31.520 --> calc_pi
   31.525 <-- calc_pi
-  31.526 <-- dbg read_line:112 got calc_pi
+  31.526 <-- dbg read_line:107 got calc_pi
   36.225 <-- pi: 3.14159165
   36.226 <-- time: 4698 ms
 итог: отправлено команд 14, принято строк 63
