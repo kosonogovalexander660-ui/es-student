@@ -63,21 +63,21 @@ static void led_status(void)
 static void led_enable(const command_t *command)
 {
     (void)command;
-    led_task_set_state(LED_ON);
+    led_task_set_state(LED_STATE_ON);
     led_status();
 }
 
 static void led_disable(const command_t *command)
 {
     (void)command;
-    led_task_set_state(LED_OFF);
+    led_task_set_state(LED_STATE_OFF);
     led_status();
 }
 
 static void led_blink(const command_t *command)
 {
     (void)command;
-    led_task_set_state(LED_BLINK);
+    led_task_set_state(LED_STATE_BLINK);
     led_status();
 }
 

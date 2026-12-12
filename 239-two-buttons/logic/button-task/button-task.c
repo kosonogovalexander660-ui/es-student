@@ -3,8 +3,8 @@
 #include "platform/platform.h"
 #include "systime/systime.h"
 
-static const uint32_t BUTTON_DEBOUNCE_MS = 20;
-static const uint32_t BUTTON_LONG_PRESS_MS = 1000;
+static const uint32_t BUTTON_DEBOUNCE_US = 20000;
+static const uint32_t BUTTON_LONG_PRESS_US = 1000000;
 
 typedef enum {
     RELEASED,
@@ -15,8 +15,8 @@ typedef enum {
 
 typedef struct {
     button_state_t state;
-    uint64_t changed_ms;
-    uint64_t pressed_ms;
+    uint64_t changed_us;
+    uint64_t pressed_us;
     uint32_t press_count;
     bool long_sent;
     button_task_callback_t on_press;
@@ -30,14 +30,14 @@ void button_task_init(unsigned number, button_task_callback_t on_press, button_t
     buttons[number] = (button_t){ .on_press = on_press, .on_long_press = on_long_press };
 }
 
-static void update_button(button_t *button, bool pressed, uint64_t now_ms)
+static void update_button(button_t *button, bool pressed, uint64_t now_us)
 {
     switch (button->state)
     {
         case RELEASED:
             if (pressed)
             {
-                button->changed_ms = now_ms;
+                button->changed_us = now_us;
                 button->state = PRESS_PENDING;
             }
             break;
@@ -46,10 +46,10 @@ static void update_button(button_t *button, bool pressed, uint64_t now_ms)
             {
                 button->state = RELEASED;
             }
-            else if (now_ms - button->changed_ms >= BUTTON_DEBOUNCE_MS)
+            else if (now_us - button->changed_us >= BUTTON_DEBOUNCE_US)
             {
                 button->state = PRESSED;
-                button->pressed_ms = now_ms;
+                button->pressed_us = now_us;
                 button->long_sent = false;
                 ++button->press_count;
                 if (!button->on_long_press && button->on_press)
@@ -61,11 +61,11 @@ static void update_button(button_t *button, bool pressed, uint64_t now_ms)
         case PRESSED:
             if (!pressed)
             {
-                button->changed_ms = now_ms;
+                button->changed_us = now_us;
                 button->state = RELEASE_PENDING;
             }
             else if (button->on_long_press && !button->long_sent &&
-                     now_ms - button->pressed_ms >= BUTTON_LONG_PRESS_MS)
+                     now_us - button->pressed_us >= BUTTON_LONG_PRESS_US)
             {
                 button->long_sent = true;
                 button->on_long_press();
@@ -76,7 +76,7 @@ static void update_button(button_t *button, bool pressed, uint64_t now_ms)
             {
                 button->state = PRESSED;
             }
-            else if (now_ms - button->changed_ms >= BUTTON_DEBOUNCE_MS)
+            else if (now_us - button->changed_us >= BUTTON_DEBOUNCE_US)
             {
                 button->state = RELEASED;
                 if (button->on_long_press && !button->long_sent && button->on_press)
@@ -90,10 +90,10 @@ static void update_button(button_t *button, bool pressed, uint64_t now_ms)
 
 void button_task_handle(void)
 {
-    uint64_t now_ms = systime_ms();
+    uint64_t now_us = systime_us();
     for (unsigned number = 0; number < sizeof(buttons) / sizeof(buttons[0]); ++number)
     {
-        update_button(&buttons[number], platform_button_read(number), now_ms);
+        update_button(&buttons[number], platform_button_read(number), now_us);
     }
 }
 

@@ -17,17 +17,13 @@ typedef enum {
     WATCH_PI,
 } stopwatch_id_t;
 
-static void long_press_blink(void)
-{
-    led_task_set_state(LED_BLINK);
-}
 
 int main(void)
 {
     platform_init();
     stdio_text_protocol_init();
     led_task_init();
-    button_task_init(0, led_task_next_state, long_press_blink);
+    button_task_init(0, led_task_next_state, led_task_blink);
     button_task_init(1, led_task_next_period, NULL);
     profiling_stopwatch_init(WATCH_LOOP, "loop");
     profiling_stopwatch_init(WATCH_COMMAND, "command");

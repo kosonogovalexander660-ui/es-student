@@ -4,9 +4,9 @@
 #include <stdint.h>
 
 typedef enum {
-    LED_OFF,
-    LED_ON,
-    LED_BLINK,
+    LED_STATE_OFF,
+    LED_STATE_ON,
+    LED_STATE_BLINK,
 } led_state_t;
 
 void led_task_init(void);

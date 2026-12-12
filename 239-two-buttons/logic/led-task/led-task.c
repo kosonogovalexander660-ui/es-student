@@ -11,17 +11,17 @@ static bool output_on;
 void led_task_init(void)
 {
     period_ms = 1000;
-    led_task_set_state(LED_BLINK);
+    led_task_set_state(LED_STATE_BLINK);
 }
 
 void led_task_handle(void)
 {
     switch (state)
     {
-        case LED_OFF:
-        case LED_ON:
+        case LED_STATE_OFF:
+        case LED_STATE_ON:
             break;
-        case LED_BLINK:
+        case LED_STATE_BLINK:
             if (systime_period_elapsed(&last_us, (uint64_t)period_ms * 500u))
             {
                 output_on = !output_on;
@@ -35,8 +35,18 @@ void led_task_set_state(led_state_t next)
 {
     state = next;
     last_us = systime_us();
-    output_on = state != LED_OFF;
-    platform_led_set(output_on);
+    switch (state)
+    {
+        case LED_STATE_OFF:
+            output_on = false;
+            platform_led_set(false);
+            break;
+        case LED_STATE_ON:
+        case LED_STATE_BLINK:
+            output_on = true;
+            platform_led_set(true);
+            break;
+    }
 }
 
 led_state_t led_task_get_state(void)
@@ -62,7 +72,7 @@ uint32_t led_task_get_period_ms(void)
 
 void led_task_next_state(void)
 {
-    led_task_set_state(state == LED_BLINK ? LED_OFF : state + 1);
+    led_task_set_state(state == LED_STATE_BLINK ? LED_STATE_OFF : state + 1);
 }
 
 void led_task_next_period(void)
@@ -79,4 +89,9 @@ void led_task_next_period(void)
             led_task_set_period_ms(250);
             break;
     }
+}
+
+void led_task_blink(void)
+{
+    led_task_set_state(LED_STATE_BLINK);
 }
